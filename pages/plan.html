@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan du musée — Musée des Réussites</title>
+  <link rel="icon" href="/assets/favicon/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    .page-plan { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; padding: 2rem; }
+    .plan-conteneur { width: 100%; max-width: 800px; background: var(--noir-2); border: 1px solid var(--or); border-radius: 8px; padding: 2rem; }
+    .plan-conteneur svg { width: 100%; height: auto; }
+    .btn-retour { margin-top: 2rem; }
+  </style>
+</head>
+<body class="page-plan">
+  <h1>Plan du Musée</h1>
+  <p>Cliquez sur une salle pour vous y rendre.</p>
+  
+  <div class="plan-conteneur">
+    <!-- Copie ton code SVG ici -->
+    <svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plan du musée">
+      <rect x="50" y="50" width="700" height="500" fill="none" stroke="#D4AF37" stroke-width="2"/>
+      
+      <a href="/pages/salle.html?id=hall" aria-label="Aller au hall d'entrée">
+        <rect x="300" y="250" width="200" height="150" fill="#1A1A1A" stroke="#D4AF37" stroke-width="2" class="salle-plan"/>
+        <text x="400" y="330" text-anchor="middle" fill="#E8E4D9" font-family="serif" font-size="20" pointer-events="none">Hall</text>
+      </a>
+      
+      <a href="/pages/salle.html?id=energie" aria-label="Aller à la salle de l'Énergie">
+        <rect x="100" y="100" width="150" height="100" fill="#1A1A1A" stroke="#D4AF37" stroke-width="2" class="salle-plan"/>
+        <text x="175" y="155" text-anchor="middle" fill="#E8E4D9" font-family="serif" font-size="16" pointer-events="none">Énergie</text>
+      </a>
+      
+      <a href="/pages/salle.html?id=sante" aria-label="Aller à la salle de la Santé">
+        <rect x="550" y="100" width="150" height="100" fill="#1A1A1A" stroke="#D4AF37" stroke-width="2" class="salle-plan"/>
+        <text x="625" y="155" text-anchor="middle" fill="#E8E4D9" font-family="serif" font-size="16" pointer-events="none">Santé</text>
+      </a>
+      
+      <a href="/pages/salle.html?id=climat" aria-label="Aller à la salle du Climat">
+        <rect x="100" y="400" width="150" height="100" fill="#1A1A1A" stroke="#D4AF37" stroke-width="2" class="salle-plan"/>
+        <text x="175" y="455" text-anchor="middle" fill="#E8E4D9" font-family="serif" font-size="16" pointer-events="none">Climat</text>
+      </a>
+      
+      <a href="/pages/salle.html?id=societe" aria-label="Aller à la salle de la Société">
+        <rect x="550" y="400" width="150" height="100" fill="#1A1A1A" stroke="#D4AF37" stroke-width="2" class="salle-plan"/>
+        <text x="625" y="455" text-anchor="middle" fill="#E8E4D9" font-family="serif" font-size="16" pointer-events="none">Société</text>
+      </a>
+      
+      <a href="/pages/salle.html?id=insolite" aria-label="Aller à la salle Insolite">
+        <rect x="350" y="450" width="100" height="80" fill="#1A1A1A" stroke="#D4AF37" stroke-width="2" class="salle-plan"/>
+        <text x="400" y="495" text-anchor="middle" fill="#E8E4D9" font-family="serif" font-size="14" pointer-events="none">Insolite</text>
+      </a>
+    </svg>
+  </div>
+  
+  <a href="/pages/salle.html?id=hall" class="btn btn-primaire btn-retour">Retour au hall</a>
+
+  <style>
+    .salle-plan { transition: fill 0.3s ease, stroke 0.3s ease; cursor: pointer; }
+    a:hover .salle-plan, a:focus .salle-plan { fill: #D4AF37; stroke: #F0D97A; }
+  </style>
+</body>
+</html>

@@ -1,0 +1,222 @@
+#modale-objet {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  animation: modale-fade-in 0.3s ease;
+}
+
+.modale-contenu {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: var(--noir-2);
+  border: 1px solid var(--gris);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+  animation: modale-slide-up 0.4s ease;
+}
+
+.modale-contenu::-webkit-scrollbar {
+  width: 8px;
+}
+
+.modale-contenu::-webkit-scrollbar-track {
+  background: var(--noir);
+}
+
+.modale-contenu::-webkit-scrollbar-thumb {
+  background: var(--gris);
+  border-radius: 4px;
+}
+
+.modale-contenu::-webkit-scrollbar-thumb:hover {
+  background: var(--or);
+}
+
+#btn-fermer {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(232, 228, 217, 0.1);
+  color: var(--blanc-casse);
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+#btn-fermer:hover,
+#btn-fermer:focus-visible {
+  background-color: var(--rouge);
+  color: var(--blanc-casse);
+  transform: rotate(90deg);
+}
+
+#objet-nom {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin-bottom: 0.5rem;
+  padding-right: 2.5rem;
+}
+
+#objet-meta {
+  font-family: var(--police-texte);
+  font-size: 0.9rem;
+  color: var(--or);
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.03em;
+}
+
+.modale-section {
+  margin-bottom: 1.25rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(107, 107, 107, 0.3);
+}
+
+.modale-section:last-of-type {
+  border-bottom: none;
+}
+
+.modale-section h3 {
+  font-size: 0.95rem;
+  color: var(--gris-clair);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-family: var(--police-texte);
+  font-weight: 600;
+}
+
+.modale-section p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--blanc-casse);
+  margin-bottom: 0;
+}
+
+.modale-section.anecdote p {
+  font-style: italic;
+  color: var(--or-clair);
+  padding-left: 1rem;
+  border-left: 2px solid var(--or);
+}
+
+.efface {
+  filter: blur(1px);
+  opacity: 0.6;
+}
+
+#timer-container {
+  position: relative;
+  width: 100%;
+  height: 32px;
+  background-color: rgba(139, 26, 26, 0.2);
+  border: 1px solid var(--rouge);
+  border-radius: 4px;
+  margin: 1.5rem 0 1rem;
+  overflow: hidden;
+}
+
+#timer-barre {
+  height: 100%;
+  background-color: var(--rouge);
+  transition: width 1s linear, background-color 0.3s ease;
+  width: 100%;
+}
+
+#timer-texte {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--police-titre);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--blanc-casse);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+#btn-memoriser {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  background-color: var(--or);
+  color: var(--noir);
+  border: none;
+  border-radius: 4px;
+  font-family: var(--police-texte);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+#btn-memoriser:hover,
+#btn-memoriser:focus-visible {
+  background-color: var(--or-clair);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.5);
+}
+
+#btn-memoriser:active {
+  transform: translateY(0);
+}
+
+@keyframes modale-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modale-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .modale-contenu {
+    padding: 1.5rem 1.25rem;
+    max-height: 95vh;
+  }
+
+  #btn-fermer {
+    top: 0.75rem;
+    right: 0.75rem;
+    width: 32px;
+    height: 32px;
+  }
+
+  #objet-nom {
+    font-size: 1.3rem;
+    padding-right: 2rem;
+  }
+
+  .modale-section p {
+    font-size: 0.95rem;
+  }
+
+  #btn-memoriser {
+    padding: 0.85rem;
+    font-size: 0.9rem;
+  }
+}

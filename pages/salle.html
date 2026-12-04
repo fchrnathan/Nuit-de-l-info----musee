@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musée des Réussites qui s'Efface — Visite</title>
+  <link rel="icon" href="/assets/favicon/favicon.ico">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/viewer.css">
+  <link rel="stylesheet" href="/css/hud.css">
+  <link rel="stylesheet" href="/css/modale.css">
+  <link rel="stylesheet" href="/css/glitch.css">
+  <link rel="stylesheet" href="/css/animations.css">
+</head>
+<body class="page-salle">
+
+  <div id="viewer"></div>
+
+  <div id="hud">
+    <div id="compteur">
+      <span id="memoire-sauvee">0</span>
+      <span class="separateur">/</span>
+      <span id="memoire-totale">0</span>
+      <span class="label">réussites sauvées</span>
+    </div>
+    <div id="hud-boutons">
+      <button id="btn-plan" aria-label="Voir le plan du musée">Plan</button>
+      <button id="btn-mode-simple" aria-label="Passer en mode galerie">Mode simple</button>
+      <button id="btn-retour-hall" aria-label="Retour au hall">Hall</button>
+    </div>
+  </div>
+
+  <div id="modale-objet" hidden role="dialog" aria-modal="true" aria-labelledby="objet-nom">
+    <div class="modale-contenu">
+      <button id="btn-fermer" aria-label="Fermer la fiche">✕</button>
+
+      <h2 id="objet-nom" class="glitch" data-text=""></h2>
+      <p id="objet-meta"></p>
+
+      <div class="modale-section">
+        <h3>Histoire</h3>
+        <p id="objet-histoire"></p>
+      </div>
+
+      <div class="modale-section">
+        <h3>Impact</h3>
+        <p id="objet-impact"></p>
+      </div>
+
+      <div class="modale-section anecdote">
+        <h3>Anecdote</h3>
+        <p id="objet-anecdote"></p>
+      </div>
+
+      <div id="timer-container">
+        <div id="timer-barre"></div>
+        <span id="timer-texte">15s</span>
+      </div>
+
+      <button id="btn-memoriser">Mémoriser cette réussite</button>
+    </div>
+  </div>
+
+  <script type="module" src="/js/viewer.js"></script>
+</body>
+</html>

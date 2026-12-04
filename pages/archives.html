@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Archives — Musée des Réussites</title>
+  <link rel="icon" href="/assets/favicon/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/accessibilite.css">
+  <style>
+    .page-archives { padding: 2rem; max-width: 1000px; margin: 0 auto; }
+    .header-archives { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+    .grille-archives { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+    .carte-archive { background: var(--noir-2); border: 1px solid var(--gris); border-radius: 8px; padding: 1rem; }
+    .carte-archive img { width: 100%; height: 150px; object-fit: cover; border-radius: 4px; }
+    .carte-archive h3 { margin-top: 1rem; color: var(--or); }
+    .carte-archive p { font-size: 0.9rem; color: var(--blanc-casse); }
+  </style>
+</head>
+<body class="page-archives">
+  <header class="header-archives">
+    <h1>Archives du Musée</h1>
+    <a href="/pages/salle.html?id=hall" class="btn btn-primaire">Retour à la visite 3D</a>
+  </header>
+  <main id="grille-archives" class="grille-archives"></main>
+
+  <script>
+    async function init() {
+      const rep = await fetch('/data/musee.json');
+      const musee = await rep.json();
+      const grille = document.getElementById('grille-archives');
+      
+      const tousObjets = musee.salles
+        .filter(s => s.type === 'exposition')
+        .flatMap(s => s.objets || []);
+
+      tousObjets.forEach(obj => {
+        const carte = document.createElement('div');
+        carte.className = 'carte-archive';
+        carte.innerHTML = `
+          <img src="${obj.image_net}" alt="${obj.nom}">
+          <h3>${obj.nom}</h3>
+          <p><strong>${obj.annee_invention} - ${obj.inventeur}</strong></p>
+          <p>${obj.histoire}</p>
+        `;
+        grille.appendChild(carte);
+      });
+    }
+    init();
+  </script>
+</body>
+</html>

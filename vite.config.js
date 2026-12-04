@@ -1,0 +1,17 @@
+import { defineConfig } from 'vite';
+
+export default defineConfig({
+  root: '.',
+  server: {
+    port: 5173,
+    open: true,
+    host: true,
+  },
+  build: {
+    outDir: 'dist',
+    emptyOutDir: true,
+  },
+  optimizeDeps: {
+    exclude: ['@photo-sphere-viewer/core', '@photo-sphere-viewer/markers-plugin'],
+  },
+});

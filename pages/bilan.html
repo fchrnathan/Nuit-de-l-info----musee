@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilan — Musée des Réussites</title>
+  <link rel="icon" href="/assets/favicon/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <link rel="stylesheet" href="/css/accessibilite.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  
+  <style>
+    .page-bilan {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 2rem;
+      background: radial-gradient(circle at center, #1A1A1A 0%, #0A0A0A 100%);
+    }
+    .bilan-conteneur {
+      max-width: 900px;
+      width: 100%;
+      text-align: center;
+    }
+    .bilan-titre {
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 1rem;
+      color: var(--or);
+    }
+    .bilan-message {
+      font-size: 1.2rem;
+      color: var(--blanc-casse);
+      margin-bottom: 3rem;
+      font-style: italic;
+    }
+    .bilan-stats {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+    }
+    .stat-box {
+      background: var(--noir-2);
+      border: 1px solid var(--gris);
+      padding: 1.5rem 2rem;
+      border-radius: 8px;
+      min-width: 200px;
+    }
+    .stat-nombre {
+      font-size: 3rem;
+      font-family: var(--police-titre);
+      font-weight: 700;
+      display: block;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+    .stat-label {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gris-clair);
+    }
+    .stat-succes .stat-nombre { color: var(--or); }
+    .stat-echec .stat-nombre { color: var(--rouge-vif); }
+    
+    .bilan-grille {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 4rem;
+      text-align: left;
+    }
+    .carte-objet {
+      background: var(--noir-2);
+      border: 1px solid var(--gris);
+      border-radius: 8px;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .carte-objet.sauve { border-color: var(--or); }
+    .carte-objet.oublie { border-color: var(--rouge-sombre); opacity: 0.6; }
+    .carte-objet img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 4px;
+      background: #000;
+    }
+    .carte-objet.sauve img { filter: none; }
+    .carte-objet.oublie img { filter: blur(4px) grayscale(1); }
+    .carte-nom {
+      font-family: var(--police-titre);
+      font-size: 1.1rem;
+      margin: 0;
+    }
+    .carte-statut {
+      font-size: 0.8rem;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+    .carte-objet.sauve .carte-statut { color: var(--or); }
+    .carte-objet.oublie .carte-statut { color: var(--rouge-vif); }
+    
+    .bilan-actions {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .btn-rejouer { background: var(--or); color: var(--noir); }
+  </style>
+</head>
+<body class="page-bilan">
+  <main class="bilan-conteneur">
+    
+    <h1 class="bilan-titre anim-fade-in-down">Le futur se souviendra-t-il ?</h1>
+    <p class="bilan-message anim-fade-in" id="bilan-message">Analyse de votre mémoire en cours...</p>
+
+    <div class="bilan-stats anim-fade-in-up delai-1">
+      <div class="stat-box stat-succes">
+        <span class="stat-nombre" id="stat-sauves">0</span>
+        <span class="stat-label">Réussites sauvées</span>
+      </div>
+      <div class="stat-box stat-echec">
+        <span class="stat-nombre" id="stat-oublies">0</span>
+        <span class="stat-label">Réussites oubliées</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-nombre" style="color: var(--gris-clair)" id="stat-non-visites">0</span>
+        <span class="stat-label">Non visitées</span>
+      </div>
+    </div>
+
+    <div class="bilan-grille anim-fade-in-up delai-2" id="bilan-grille">
+    </div>
+
+    <div class="bilan-actions anim-fade-in-up delai-3">
+      <button class="btn btn-primaire btn-rejouer" id="btn-rejouer">Rejouer l'expérience</button>
+      <a href="/" class="btn btn-secondaire">Retour à l'accueil</a>
+    </div>
+
+  </main>
+
+  <script type="module" src="/js/bilan.js"></script>
+</body>
+</html>

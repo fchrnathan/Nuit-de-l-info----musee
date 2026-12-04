@@ -1,0 +1,128 @@
+.page-accueil {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background: radial-gradient(ellipse at center, #1a1a1a 0%, #0A0A0A 70%);
+  overflow: hidden;
+}
+
+.accueil-contenu {
+  max-width: 720px;
+  text-align: center;
+  animation: fade-in 1.5s ease forwards;
+}
+
+.accueil-texte {
+  font-family: var(--police-titre);
+  font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+  line-height: 1.8;
+  color: var(--blanc-casse);
+  margin-bottom: 3rem;
+  min-height: 200px;
+}
+
+.accueil-texte .ligne {
+  display: block;
+  opacity: 0;
+  animation: fade-in-up 1s ease forwards;
+}
+
+.accueil-texte .ligne:nth-child(1) { animation-delay: 0.5s; }
+.accueil-texte .ligne:nth-child(2) { animation-delay: 1.5s; }
+.accueil-texte .ligne:nth-child(3) { animation-delay: 2.5s; }
+.accueil-texte .ligne:nth-child(4) { animation-delay: 3.5s; }
+.accueil-texte .ligne:nth-child(5) { animation-delay: 4.5s; }
+.accueil-texte .ligne:nth-child(6) { animation-delay: 5.5s; }
+.accueil-texte .ligne:nth-child(7) { animation-delay: 6.5s; }
+
+.accueil-texte .ligne:last-child {
+  color: var(--or);
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+.accueil-titre {
+  font-size: clamp(2rem, 6vw, 4rem);
+  margin-bottom: 1rem;
+  letter-spacing: 0.02em;
+}
+
+.accueil-sous-titre {
+  font-family: var(--police-texte);
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  color: var(--gris-clair);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 3rem;
+}
+
+.btn-entrer {
+  display: inline-block;
+  padding: 1rem 3rem;
+  font-family: var(--police-titre);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--noir);
+  background-color: var(--or);
+  border: none;
+  border-radius: 4px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  animation: pulse-forte 2.5s ease-in-out infinite, fade-in 2s ease 7s forwards;
+  opacity: 0;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-entrer:hover,
+.btn-entrer:focus-visible {
+  background-color: var(--or-clair);
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 8px 30px rgba(212, 175, 55, 0.6);
+  text-decoration: none;
+}
+
+.lien-mode-simple {
+  display: block;
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  color: var(--gris);
+  letter-spacing: 0.05em;
+  transition: color 0.3s ease;
+}
+
+.lien-mode-simple:hover,
+.lien-mode-simple:focus-visible {
+  color: var(--or);
+}
+
+@media (max-width: 768px) {
+  .page-accueil {
+    padding: 1.5rem;
+  }
+
+  .accueil-texte {
+    font-size: 1rem;
+    min-height: 240px;
+    margin-bottom: 2rem;
+  }
+
+  .btn-entrer {
+    padding: 0.85rem 2rem;
+    font-size: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .accueil-texte .ligne {
+    opacity: 1;
+    animation: none !important;
+  }
+
+  .btn-entrer {
+    opacity: 1;
+    animation: none !important;
+  }
+}
