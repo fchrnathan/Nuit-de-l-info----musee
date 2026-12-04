@@ -8,20 +8,20 @@
   
   <title>Le Musée des Réussites qui s'Efface — Nuit de l'Info 2026</title>
   
-  <!-- Favicon -->
-  <link rel="icon" href="/assets/favicon/favicon.ico" type="image/x-icon">
+  <!-- Favicon (chemin relatif) -->
+  <link rel="icon" href="assets/favicon/favicon.ico" type="image/x-icon">
   
   <!-- Polices -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
   
-  <!-- Styles -->
-  <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/accueil.css">
-  <link rel="stylesheet" href="/css/animations.css">
-  <link rel="stylesheet" href="/css/accessibilite.css">
-  <link rel="stylesheet" href="/css/responsive.css">
+  <!-- Styles (chemins relatifs) -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/accueil.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/accessibilite.css">
+  <link rel="stylesheet" href="css/responsive.css">
 
   <style>
     /* Styles spécifiques pour la galerie d'images d'arrière-plan */
@@ -32,7 +32,7 @@
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 1rem;
-      opacity: 0.15; /* Très discret pour ne pas gêner la lecture */
+      opacity: 0.15;
       pointer-events: none;
       padding: 2rem;
     }
@@ -46,16 +46,14 @@
       animation: flottement 10s ease-in-out infinite alternate;
     }
 
-    /* Décalage pour que les images ne bougent pas toutes en même temps */
     .galerie-fond img:nth-child(2n) { animation-delay: 2s; }
     .galerie-fond img:nth-child(3n) { animation-delay: 4s; }
 
     .accueil-contenu {
       position: relative;
-      z-index: 10; /* Au-dessus de la galerie */
+      z-index: 10;
     }
 
-    /* Style pour le petit rappel des icônes en bas */
     .icones-rappel {
       display: flex;
       justify-content: center;
@@ -73,23 +71,20 @@
 </head>
 <body class="page-accueil">
 
-  <!-- Lien d'évitement pour l'accessibilité -->
   <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
 
-  <!-- Galerie d'images en arrière-plan -->
+  <!-- Galerie d'images (chemins relatifs) -->
   <div class="galerie-fond" aria-hidden="true">
-    <!-- Remplace ces noms par les vrais noms de tes fichiers si nécessaire -->
-    <img src="/assets/objets/robot-mascotte-net.jpg" alt="">
-    <img src="/assets/objets/serment-ia-net.jpg" alt="">
-    <img src="/assets/objets/record-fou-rire-net.jpg" alt="">
-    <img src="/assets/objets/drone-reforestation-net.jpg" alt="">
-    <img src="/assets/objets/arbitre-augmente-net.jpg" alt="">
-    <img src="/assets/objets/organe-imprime-net.jpg" alt="">
-    <img src="/assets/objets/recif-reparateur-net.jpg" alt="">
-    <img src="/assets/objets/premier-plasma-net.jpg" alt="">
+    <img src="assets/objets/robot-mascotte-net.jpg" alt="">
+    <img src="assets/objets/serment-ia-net.jpg" alt="">
+    <img src="assets/objets/record-fou-rire-net.jpg" alt="">
+    <img src="assets/objets/drone-reforestation-net.jpg" alt="">
+    <img src="assets/objets/arbitre-augmente-net.jpg" alt="">
+    <img src="assets/objets/organe-imprime-net.jpg" alt="">
+    <img src="assets/objets/recif-reparateur-net.jpg" alt="">
+    <img src="assets/objets/premier-plasma-net.jpg" alt="">
   </div>
 
-  <!-- Écran de transition (fondu vers le hall) -->
   <div class="transition-ecran" id="transition-ecran" aria-hidden="true"></div>
 
   <main id="contenu-principal" class="accueil-contenu" role="main">
@@ -100,7 +95,6 @@
       Nuit de l'Info 2026 — 20<sup>ème</sup> édition
     </p>
 
-    <!-- Texte narratif -->
     <div class="accueil-texte" aria-live="polite">
       <span class="ligne">Il y a vingt ans, vous avez vu le futur.</span>
       <span class="ligne">Des inventions. Des découvertes. Des réussites.</span>
@@ -111,30 +105,30 @@
       <span class="ligne">Entrez. Sauvez ce qui peut l'être.</span>
     </div>
 
-    <!-- Bouton principal -->
-    <a href="/pages/salle.html?id=hall" class="btn-entrer" id="btn-entrer">
+    <!-- Bouton principal (chemin relatif) -->
+    <a href="pages/salle.html?id=hall" class="btn-entrer" id="btn-entrer">
       Entrer dans le musée
     </a>
 
-    <!-- Lien vers le mode simple (accessibilité) -->
-    <a href="/pages/archives.html" class="lien-mode-simple">
+    <!-- Lien mode simple (chemin relatif) -->
+    <a href="pages/archives.html" class="lien-mode-simple">
       📖 Accéder au mode lecture simple (sans 3D)
     </a>
 
-    <!-- Rappel visuel de tes icônes -->
+    <!-- Icônes (chemins relatifs) -->
     <div class="icones-rappel" aria-hidden="true">
-      <img src="/assets/icones/hotspot-instable.svg" alt="Objet instable">
-      <img src="/assets/icones/hotspot-navigation.svg" alt="Porte">
-      <img src="/assets/icones/hotspot-sauve.svg" alt="Objet sauvé">
-      <img src="/assets/icones/icone-memoire.svg" alt="Mémoire">
-      <img src="/assets/icones/icone-mode-simple.svg" alt="Livre">
-      <img src="/assets/icones/icone-plan.svg" alt="Carte">
+      <img src="assets/icones/hotspot-instable.svg" alt="Objet instable">
+      <img src="assets/icones/hotspot-navigation.svg" alt="Porte">
+      <img src="assets/icones/hotspot-sauve.svg" alt="Objet sauvé">
+      <img src="assets/icones/icone-memoire.svg" alt="Mémoire">
+      <img src="assets/icones/icone-mode-simple.svg" alt="Livre">
+      <img src="assets/icones/icone-plan.svg" alt="Carte">
     </div>
 
   </main>
 
-  <!-- Script d'accueil -->
-  <script type="module" src="/js/main.js"></script>
+  <!-- Script (chemin relatif) -->
+  <script type="module" src="js/main.js"></script>
   
 </body>
 </html>

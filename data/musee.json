@@ -31,7 +31,7 @@
     "bilan": {
       "succes": "Vous avez sauvé {sauves} réussites sur {total}. Le futur se souviendra de vous.",
       "echec": "Vous avez sauvé {sauves} réussites sur {total}. {perdus} sont perdues à jamais.",
-      "parfait": "Vous avez sauvé toutes les réussites. L'Humanité se souviendra.",
+      "parfait": "Vous avez sauve toutes les réussites. L'Humanité se souviendra.",
       "aucun": "Vous n'avez sauvé aucune réussite. Le futur est oublié."
     }
   },
@@ -41,7 +41,7 @@
       "id": "hall",
       "nom": "Hall d'entrée",
       "type": "navigation",
-      "panorama": "/assets/panoramas/magnific_cracked-marble-walls_SyEYY4gUb8.png",
+      "panorama": "../assets/panoramas/magnific_cracked-marble-walls_SyEYY4gUb8.png",
       "description": "Le hall principal. Les murs sont fissurés. La mémoire vacille.",
       "hotspots": [
         {
@@ -86,7 +86,7 @@
       "id": "energie",
       "nom": "Salle de l'Énergie",
       "type": "exposition",
-      "panorama": "/assets/panoramas/magnific_volumetric-god-rays-coming-from-broken-skylights-above_xSmZnNajfW.png",
+      "panorama": "../assets/panoramas/magnific_volumetric-god-rays-coming-from-broken-skylights-above_xSmZnNajfW.png",
       "description": "Les révolutions énergétiques de 2006 à 2046.",
       "objets": [
         {
@@ -98,8 +98,8 @@
           "impact": "A permis de remplacer les centrales à charbon dans 40 pays et de fournir une énergie décarbonée à 2 milliards de personnes.",
           "anecdote": "Le premier plasma a duré 3 minutes. Les ingénieurs ont pleuré. Le second a duré 6 heures. Ils ont fait la fête.",
           "position": { "yaw": 0.5, "pitch": -0.1 },
-          "image_net": "/assets/objets/magnific_the-reactor-core-is-a-glowing-ring-emitting_s7aWFe7l8e.jepg",
-          "image_flou": "/assets/objets/magnific_the-reactor-core-is-a-glowing-ring-emitting_s7aWFe7l8e.jepg",
+          "image_net": "../assets/objets/magnific_the-reactor-core-is-a-glowing-ring-emitting_s7aWFe7l8e.png",
+          "image_flou": "../assets/objets/magnific_the-reactor-core-is-a-glowing-ring-emitting_s7aWFe7l8e.png",
           "duree_memoire": 15,
           "tags": ["énergie", "fusion", "ITER"]
         },
@@ -112,8 +112,8 @@
           "impact": "A permis de réduire de 65 % les émissions du transport routier dans les régions viticoles et de créer 15 000 emplois locaux.",
           "anecdote": "Les vignerons ont d'abord cru à une blague. Puis ils ont vu leurs factures de carburant baisser.",
           "position": { "yaw": -1.0, "pitch": 0.0 },
-          "image_net": "/assets/objets/magnific_next-to-the-bottle_gOC0uJwSXO.jepg",
-          "image_flou": "/assets/objets/magnific_next-to-the-bottle_gOC0uJwSXO.jepg",
+          "image_net": "../assets/objets/magnific_next-to-the-bottle_gOC0uJwSXO.png",
+          "image_flou": "../assets/objets/magnific_next-to-the-bottle_gOC0uJwSXO.png",
           "duree_memoire": 15,
           "tags": ["énergie", "biocarburant", "Le Mans"]
         }
@@ -124,7 +124,7 @@
       "id": "sante",
       "nom": "Salle de la Santé",
       "type": "exposition",
-      "panorama": "/assets/panoramas/magnific_360-equirectangular-panorama-of-a-museum-room-about-medicine_xSmZGyhjfW.png",
+      "panorama": "../assets/panoramas/magnific_360-equirectangular-panorama-of-a-museum-room-about-medicine_xSmZGyhjfW.png",
       "description": "Les révolutions médicales de 2006 à 2046.",
       "objets": [
         {
@@ -136,8 +136,8 @@
           "impact": "A sauvé 500 000 grands brûlés et mis fin aux listes d'attente pour les greffes de peau.",
           "anecdote": "La première patiente greffée a demandé si elle pourrait bronzer. Les chercheurs ont mis 2 ans à répondre 'oui, mais avec modération'.",
           "position": { "yaw": 0.8, "pitch": -0.2 },
-          "image_net": "/assets/objets/magnific_close-up-of-a-cute-small-robot_6ArBTzZiJO.jepg",
-          "image_flou": "/assets/objets/magnific_close-up-of-a-translucent-sheet_6ArIs52iJO.jepg",
+          "image_net": "../assets/objets/magnific_close-up-of-a-translucent-sheet_6ArIs52iJO.png",
+          "image_flou": "../assets/objets/magnific_close-up-of-a-translucent-sheet_6ArIs52iJO.png",
           "duree_memoire": 15,
           "tags": ["santé", "biotech", "GENESIS"]
         },
@@ -150,8 +150,8 @@
           "impact": "A permis de supprimer les listes d'attente pour les greffes rénales dans 12 pays et de sauver 1,2 million de vies.",
           "anecdote": "Le premier patient greffé a fêté ses 10 ans de greffe en 2051, en faisant un marathon.",
           "position": { "yaw": -0.6, "pitch": -0.1 },
-          "image_net": "/assets/objets/magnific_close-up-of-a-translucent-3d-printed-kidney_fH0wbWzCDY.jepg",
-          "image_flou": "/assets/objets/magnific_close-up-of-a-translucent-3d-printed-kidney_fH0wbWzCDY.jepg",
+          "image_net": "../assets/objets/magnific_close-up-of-a-translucent-3d-printed-kidney_fH0wbWzCDY.png",
+          "image_flou": "../assets/objets/magnific_close-up-of-a-translucent-3d-printed-kidney_fH0wbWzCDY.png",
           "duree_memoire": 15,
           "tags": ["santé", "biotech", "3D"]
         }
@@ -162,7 +162,7 @@
       "id": "climat",
       "nom": "Salle du Climat",
       "type": "exposition",
-      "panorama": "/assets/panoramas/magnific_glass-display-cases-containing-holographic-coral-reefs_XmRkJGyBfo.png",
+      "panorama": "../assets/panoramas/magnific_glass-display-cases-containing-holographic-coral-reefs_XmRkJGyBfo.png",
       "description": "Les révolutions climatiques de 2006 à 2046.",
       "objets": [
         {
@@ -174,8 +174,8 @@
           "impact": "A permis de restaurer 10 000 km² de récifs coralliens dans le monde.",
           "anecdote": "Les oursins introduits en 2026 ont tellement bien travaillé qu'ils ont dû être retirés en 2028. Le récif s'était réparé tout seul.",
           "position": { "yaw": 0.3, "pitch": 0.1 },
-          "image_net": "/assets/objets/magnific_nette-a-vibrant-artificial-coral-reef_YM7fHSQWeC.jepg",
-          "image_flou": "/assets/objets/magnific_nette-a-vibrant-artificial-coral-reef_YM7fHSQWeC.jepg",
+          "image_net": "../assets/objets/magnific_nette-a-vibrant-artificial-coral-reef_YM7fHSQWeC.png",
+          "image_flou": "../assets/objets/magnific_nette-a-vibrant-artificial-coral-reef_YM7fHSQWeC.png",
           "duree_memoire": 15,
           "tags": ["climat", "écologie", "SfN", "CNRS"]
         },
@@ -188,8 +188,8 @@
           "impact": "A permis de restaurer 50 millions d'hectares de forêts dégradées et de capturer 2 gigatonnes de CO2.",
           "anecdote": "Le premier drone a été testé dans un champ de maïs, et a accidentellement planté 300 érables dans un parking.",
           "position": { "yaw": -0.9, "pitch": -0.1 },
-          "image_net": "/assets/objets/magnific_close-up-of-a-small-autonomous-drone-dropping-seed_79FTRXUJAL.jepg",
-          "image_flou": "/assets/objets/magnific_close-up-of-a-small-autonomous-drone-dropping-seed_79FTRXUJAL.jepg",
+          "image_net": "../assets/objets/magnific_close-up-of-a-small-autonomous-drone-dropping-seed_79FTRXUJAL.png",
+          "image_flou": "../assets/objets/magnific_close-up-of-a-small-autonomous-drone-dropping-seed_79FTRXUJAL.png",
           "duree_memoire": 15,
           "tags": ["climat", "drone", "reforestation"]
         }
@@ -200,7 +200,7 @@
       "id": "societe",
       "nom": "Salle de la Société",
       "type": "exposition",
-      "panorama": "/assets/panoramas/magnific_cracked-grey-marble-walls-with-faded-text-documents_jUh2B8XLD0.png",
+      "panorama": "../assets/panoramas/magnific_cracked-grey-marble-walls-with-faded-text-documents_jUh2B8XLD0.png",
       "description": "Les révolutions sociales de 2006 à 2046.",
       "objets": [
         {
@@ -212,8 +212,8 @@
           "impact": "A permis de prévenir les dérives des IA autonomes dans les systèmes critiques (santé, justice, énergie).",
           "anecdote": "La première IA à prêter serment a demandé si elle pouvait avoir un avocat. Les juristes ont débattu pendant 6 mois.",
           "position": { "yaw": 1.1, "pitch": -0.2 },
-          "image_net": "/assets/objets/magnific_close-up-of-a-glowing-holographic-document-floating_xSm2y4GjfW.jepg",
-          "image_flou": "/assets/objets/magnific_close-up-of-a-glowing-holographic-document-floating_xSm2y4GjfW.jepg",
+          "image_net": "../assets/objets/magnific_close-up-of-a-glowing-holographic-document-floating_xSm2y4GjfW.png",
+          "image_flou": "../assets/objets/magnific_close-up-of-a-glowing-holographic-document-floating_xSm2y4GjfW.png",
           "duree_memoire": 15,
           "tags": ["société", "IA", "alignement", "éthique"]
         },
@@ -226,8 +226,8 @@
           "impact": "A permis de réduire de 80 % les conflits dans les compétitions amateurs et de libérer les bénévoles.",
           "anecdote": "Le système a été programmé pour dire 'Bien joué !' à chaque point. Les joueurs ont fini par détester cette voix.",
           "position": { "yaw": -0.7, "pitch": 0.0 },
-          "image_net": "/assets/objets/magnific_close-up-of-a-small-portable-ai-referee-device_5jB6UEsKxe.jepg",
-          "image_flou": "/assets/objets/magnific_close-up-of-a-small-portable-ai-referee-device_5jB6UEsKxe.jepg",
+          "image_net": "../assets/objets/magnific_close-up-of-a-small-portable-ai-referee-device_5jB6UEsKxe.png",
+          "image_flou": "../assets/objets/magnific_close-up-of-a-small-portable-ai-referee-device_5jB6UEsKxe.png",
           "duree_memoire": 15,
           "tags": ["société", "sport", "IA", "arbitrage"]
         }
@@ -238,7 +238,7 @@
       "id": "insolite",
       "nom": "Salle Insolite",
       "type": "exposition",
-      "panorama": "/assets/panoramas/magnific_a-cute-small-robot-mascot-in-the-corner_CqTwnTtEEy.png",
+      "panorama": "../assets/panoramas/magnific_a-cute-small-robot-mascot-in-the-corner_CqTwnTtEEy.png",
       "description": "Les réussites inattendues, drôles ou absurdes de 2006 à 2046.",
       "objets": [
         {
@@ -250,8 +250,8 @@
           "impact": "A réduit de 40 % la solitude ressentie par les résidents des EHPAD dans 15 pays.",
           "anecdote": "Le premier robot a été surnommé 'Papy' par les résidents, et a reçu une médaille de la ville de Kyoto.",
           "position": { "yaw": 0.2, "pitch": -0.3 },
-          "image_net": "/assets/objets/magnific_close-up-of-a-cute-small-robot_6ArBTzZiJO.jepg",
-          "image_flou": "/assets/objets/magnific_close-up-of-a-cute-small-robot_6ArBTzZiJO.jepg",
+          "image_net": "../assets/objets/magnific_close-up-of-a-cute-small-robot_6ArBTzZiJO.png",
+          "image_flou": "../assets/objets/magnific_close-up-of-a-cute-small-robot_6ArBTzZiJO.png",
           "duree_memoire": 15,
           "tags": ["insolite", "robot", "émotion"]
         },
@@ -264,8 +264,8 @@
           "impact": "A permis de collecter 2 millions d'euros pour la recherche sur la dépression.",
           "anecdote": "Le record a été validé par un huissier lui-même pris d'un fou rire, ce qui a failli annuler la validation.",
           "position": { "yaw": -0.4, "pitch": 0.1 },
-          "image_net": "/assets/objets/magnific_close-up-of-a-golden-trophy-shaped_xSm24ATjfW.jepg",
-          "image_flou": "/assets/objets/magnific_close-up-of-a-golden-trophy-shaped_xSm24ATjfW.jepg",
+          "image_net": "../assets/objets/magnific_close-up-of-a-golden-trophy-shaped_xSm24ATjfW.png",
+          "image_flou": "../assets/objets/magnific_close-up-of-a-golden-trophy-shaped_xSm24ATjfW.png",
           "duree_memoire": 15,
           "tags": ["insolite", "record", "solidarité"]
         }
